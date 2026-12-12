@@ -1,0 +1,24 @@
+Phishing indicators
+1. Sender Spoofing
+
+The sender claims to be PayPal Security but uses example.net.
+
+
+2. Suspicious Link
+
+The link http://example.net/verify is not a PayPal domain.
+
+
+3. Urgent Language
+
+Words like "URGENT" and "permanently suspended" create fear.
+
+
+4. URL Mismatch
+
+The email claims to be from PayPal, but the link uses another domain.
+
+
+5. Grammar Mistake
+
+"temporary blocked" should be "temporarily blocked"
